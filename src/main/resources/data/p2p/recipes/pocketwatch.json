@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "pocketwatch",
+  "ingredients": [
+
+    {"item": "minecraft:clock"},
+    {"item": "minecraft:redstone"},
+    {"item": "minecraft:iron_ingot"}
+
+  ],
+  "result": {
+    "item": "p2p:pocketwatch"
+  }
+}

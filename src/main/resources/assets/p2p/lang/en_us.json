@@ -1,0 +1,9 @@
+{
+  "item.p2p.pocketwatch": "Speedrunner's Pocket Watch",
+  "pocketwatch.see_points": "Now seeing points!",
+  "pocketwatch.hide_points": "No longer seeing points",
+  "pocketwatch.start": "Started the clock! Go to another point!",
+  "pocketwatch.stop": "You completed this run in",
+  "pocketwatch.seconds": "seconds!",
+  "pocketwatch.leaderboard": "Leaderboard"
+}
